@@ -7,6 +7,10 @@
   <meta name="description" content="서울시스템크린. 서울 전 지역 에어컨 분해 세척 전문. 하청 없는 대표 직접 시공, 친환경 약품. 010-5178-5332">
   <!-- 검색엔진 등록/공유 미리보기 -->
   <link rel="canonical" href="https://seoulsystemclean.kr/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#034099">
   <meta name="naver-site-verification" content="a4fb3fb01491e520b0929dc7b0a3e46976381f57" />
   <meta name="naver-site-verification" content="806eece895b34cc36a9809caaeb63b876429e63a" />
   <meta name="robots" content="index,follow" />
@@ -15,12 +19,21 @@
   <meta property="og:title" content="서울시스템크린 | 에어컨 현장맞춤 정밀세척 전문" />
   <meta property="og:description" content="서울시스템크린. 서울 전 지역 에어컨 분해 세척 전문. 하청 없는 대표 직접 시공, 친환경 약품. 010-5178-5332" />
   <meta property="og:url" content="https://seoulsystemclean.kr/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://seoulsystemclean.kr/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="서울시스템크린 로고 - 에어컨 정밀분해 세척 전문" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://seoulsystemclean.kr/og-image.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "서울시스템크린",
+    "logo": "https://seoulsystemclean.kr/logo.png",
+    "image": "https://seoulsystemclean.kr/og-image.png",
     "description": "서울 전 지역 에어컨(시스템에어컨·스탠드·벽걸이·업소용) 분해 세척 전문 업체. 대표가 직접 시공합니다.",
     "url": "https://seoulsystemclean.kr/",
     "telephone": "+82-10-5178-5332",
@@ -71,6 +84,14 @@
       letter-spacing: -0.2px;
     }
     .brand-name { font-size: 18px; font-weight: 800; color: var(--dark); letter-spacing: -0.5px; }
+    .logo-mark {
+      width: 38px; height: 38px; display: block; border-radius: 9px;
+      box-shadow: 0 2px 8px rgba(3, 64, 153, 0.20); flex: none;
+    }
+    @media (max-width: 480px) {
+      .logo-badge { display: none; }
+      .brand-name { font-size: 17px; }
+    }
     .header-btn {
       background: var(--primary-light); color: var(--primary);
       font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 20px;
@@ -251,7 +272,11 @@
       background: #252830; color: #9EABB8;
       padding: 36px 20px 40px; font-size: 12px; line-height: 1.7;
     }
-    .footer-brand { font-size: 16px; font-weight: 800; color: #FFF; margin-bottom: 10px; }
+    .footer-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 16px; font-weight: 800; color: #FFF; margin-bottom: 10px;
+    }
+    .footer-logo { height: 34px; width: auto; display: block; flex: none; }
     .footer-links { display: flex; gap: 14px; margin: 16px 0; }
     .footer-links a { color: #FFF; font-weight: 600; text-decoration: underline; }
     
@@ -281,10 +306,11 @@
 
   <!-- Header -->
   <header>
-    <div class="logo-area">
-      <span class="logo-badge">대표 직접시공</span>
+    <a href="/" class="logo-area" aria-label="서울시스템크린 홈페이지">
+      <img class="logo-mark" src="logo-mark.png" width="38" height="38" alt="서울시스템크린 로고">
       <span class="brand-name">서울시스템크린</span>
-    </div>
+      <span class="logo-badge">대표 직접시공</span>
+    </a>
     <a href="tel:010-5178-5332" class="header-btn">
       📞 010-5178-5332
     </a>
@@ -587,7 +613,10 @@
 
   <!-- Business Footer -->
   <footer>
-    <div class="footer-brand">서울시스템크린</div>
+    <div class="footer-brand">
+      <img class="footer-logo" src="logo-white.png" width="40" height="34" alt="서울시스템크린 로고">
+      <span>서울시스템크린</span>
+    </div>
     <p>
       대표 : 김진희 | 사업장 소재지 : 서울 성동구 사근동길 47 인암빌<br>
       대표 직통 전화 : 010-5178-5332 | 문의 시간 : 365일 24시간 상담 환영<br>
