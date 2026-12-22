@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+
+# AI 검색·크롤러 안내: https://seoulsystemclean.kr/llms.txt
 Sitemap: https://seoulsystemclean.kr/sitemap.xml
