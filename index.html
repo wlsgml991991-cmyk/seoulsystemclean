@@ -546,6 +546,15 @@
       display: flex; align-items: center; justify-content: center; gap: 6px;
       box-shadow: 0 4px 15px rgba(51, 102, 255, 0.3);
     }
+
+    /* Service Areas (district pages) */
+    .area-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .area-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 2px; transition: transform 0.1s; }
+    .area-card:active { transform: scale(0.98); }
+    .area-card .area-name { font-size: 15px; font-weight: 800; color: var(--dark); }
+    .area-card .area-sub { font-size: 12px; color: var(--gray); line-height: 1.4; }
+    .area-card .area-go { font-size: 12px; font-weight: 700; color: var(--primary); margin-top: 4px; }
+    @media (max-width: 380px) { .area-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -891,6 +900,51 @@
       <div class="faq-q"><span class="q-mark">Q.</span><span>예약과 문의는 어떻게 하나요?</span></div>
       <div class="faq-a">대표 직통 전화 010-5178-5332로 전화하거나 카카오톡 채널 1:1 채팅으로 문의하시면 됩니다. 홈페이지 간편 견적 폼에서 지역·수량·기종을 남기면 문자로도 상담을 신청할 수 있습니다. 365일 24시간 상담을 받고 있습니다.</div>
     </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section class="section" id="service-areas" style="border-top: 1px solid var(--border);">
+    <div class="sec-tag">SERVICE AREAS</div>
+    <h2 class="sec-title">서울 주요 7개 구 서비스 지역 안내</h2>
+    <p class="sec-desc">구별 시공 사례와 출장 안내를 확인해 보세요. 어느 지역이든 대표가 직접 방문합니다.</p>
+    <div class="area-grid">
+      <a class="area-card" href="/areas/seongbuk.html">
+        <span class="area-name">성북구 에어컨청소</span>
+        <span class="area-sub">길음·장위·보문·안암·정릉</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/seongdong.html">
+        <span class="area-name">성동구 에어컨청소</span>
+        <span class="area-sub">사근·마장·옥수·행당·성수 (본사)</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/dongdaemun.html">
+        <span class="area-name">동대문구 에어컨청소</span>
+        <span class="area-sub">청량리·전농·휘경·장안·이문</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/gwangjin.html">
+        <span class="area-name">광진구 에어컨청소</span>
+        <span class="area-sub">구의·자양·군자·광장</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/gangdong.html">
+        <span class="area-name">강동구 에어컨청소</span>
+        <span class="area-sub">둔촌·천호·고덕·길동</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/gangnam.html">
+        <span class="area-name">강남구 에어컨청소</span>
+        <span class="area-sub">개포·대치·역삼·도곡</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+      <a class="area-card" href="/areas/seocho.html">
+        <span class="area-name">서초구 에어컨청소</span>
+        <span class="area-sub">서초·반포·방배·양재</span>
+        <span class="area-go">상세 안내 보기 →</span>
+      </a>
+    </div>
+    <p style="margin-top: 14px; font-size: 13px; color: var(--gray);">전 지역 출장 문의는 <a href="tel:010-5178-5332" style="color: var(--primary); font-weight: 700;">010-5178-5332</a> 또는 <a href="https://pf.kakao.com/_Hzxjjn/chat" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">카카오톡 채널</a>로 연락 주세요.</p>
   </section>
 
   <!-- Business Footer -->
